@@ -15,7 +15,7 @@
         .sidebar-menu li a { display: block; padding: 15px 25px; color: #cbd5e0; text-decoration: none; transition: 0.3s; }
         .sidebar-menu li a:hover { background: #34495e; color: white; }
 
-        /* Main Content */
+        
         .main-content { margin-left: 250px; width: 100%; }
         .header { background: white; padding: 20px 30px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
         .container { padding: 30px; }
